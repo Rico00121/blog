@@ -7,10 +7,10 @@ Categories: []
 summary: "Watching Doubao make phone calls for people took me from amazement to sadness. Some thoughts on what happens to social life and the distribution of resources when agents replace human conversation."
 DisableComments: false
 draft: false
-images: ["images/doubao-city-cover.png"]
+images: ["images/doubao-city-cover-v2.png"]
 ---
 
-![A goofy chibi Doubao destroying a city](images/doubao-city-cover.png)
+![A goofy chibi Doubao destroying a city](images/doubao-city-cover-v2.png)
 
 Today my girlfriend told me that Doubao can make phone calls now. Maybe thanks to the recommendation algorithm, after work tonight I came across a short video of Doubao making a call. It was calling a business to ask for information on behalf of a blogger with social anxiety. The woman who answered clearly couldn't tell it was AI, and very patiently answered all of Doubao's questions.
 

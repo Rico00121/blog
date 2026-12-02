@@ -7,10 +7,10 @@ Categories: []
 summary: "看到豆包替人打电话后，从震惊到悲哀的一点思考：当代理替代人与人的沟通，社交和社会资源会走向哪里？"
 DisableComments: false
 draft: false
-images: ["images/doubao-city-cover.png"]
+images: ["images/doubao-city-cover-v2.png"]
 ---
 
-![傻豆包毁灭城市的 Q 版封面](images/doubao-city-cover.png)
+![傻豆包毁灭城市的 Q 版封面](images/doubao-city-cover-v2.png)
 
 今天女朋友和我说豆包可以打电话了，可能因为推荐算法，晚上下班就在网上刷到了豆包打电话的短视频。豆包替社恐的博主打电话给商家咨询信息。接电话的是一个阿姨，明显没有听出来这是 AI，非常耐心的解答了所有豆包的问题。
 
